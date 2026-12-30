@@ -1,0 +1,2471 @@
+{
+  "sourceCommit": "91b127a29cc23800addd7bf07d53a2e847010fc4",
+  "lessons": [
+    {
+      "id": "o1-sun",
+      "o": 1,
+      "n": 1,
+      "title": "The Sun Runs the Show",
+      "qs": [
+        "1-0",
+        "1-15",
+        "1-28",
+        "1-30",
+        "1-31"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": "sagan",
+      "terms": [
+        "The Sun",
+        "Solar system",
+        "Hydrogen",
+        "Sunlight travel time",
+        "Astronomical unit (AU)"
+      ],
+      "objective": "Today's goal: explain what the Sun is and what the solar system includes, and use the astronomical unit and light's travel time to describe distances.",
+      "refresher": "A star makes its own light. A planet orbits a star and shines by reflecting its light. A kilometer is 1,000 meters.",
+      "teaches": {
+        "1-0": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-31": {
+          "slides": [
+            3
+          ],
+          "text": "3"
+        },
+        "1-30": {
+          "slides": [
+            4
+          ],
+          "text": "4"
+        },
+        "1-15": {
+          "slides": [
+            5
+          ],
+          "text": "5"
+        },
+        "1-28": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: explain what the Sun is and what the solar system includes, and use the astronomical unit and light's travel time to describe distances.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "sun",
+          "cap": "The Sun is a star. It's the same kind of object as the stars you see at night. It just looks huge and bright because it's so close to us.",
+          "base": true
+        },
+        {
+          "n": 3,
+          "scene": "system",
+          "cap": "The Sun and everything that orbits it make up the solar system: eight planets, their moons, dwarf planets, asteroids and comets. The Sun holds about 99.8 percent of all the mass.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "pie",
+          "cap": "The Sun is made mostly of hydrogen, the simplest and most common element in the universe. Deep in the Sun's core, hydrogen is the fuel that keeps it shining.",
+          "base": true
+        },
+        {
+          "n": 5,
+          "scene": "scale",
+          "cap": "Earth's average distance from the Sun is about 150 million kilometers. Astronomers call that one astronomical unit, or A U. It's a handy ruler for the solar system. Jupiter is about 5 A U away.",
+          "base": true
+        },
+        {
+          "n": 6,
+          "scene": "travel",
+          "cap": "Light is the fastest thing there is, but it still needs time to cross 150 million kilometers. Sunlight takes about 8 minutes to reach Earth. So you always see the Sun as it was 8 minutes ago!",
+          "base": true
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: distances are averages, because orbits aren't perfect circles. The drawings are not to scale. The real Sun is far bigger, and the planets are far more spread out.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-sun",
+          "title": "Quick lab",
+          "scene": "scale",
+          "note": "light-pulse timer",
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "predict",
+              "kind": "predict",
+              "steps": null,
+              "prompt": "Light takes about 8 minutes to cross 1 AU. About how long does sunlight take to reach Jupiter, about 5.2 AU from the Sun?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "About 40 minutes",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "About 8 minutes",
+                  "ok": false,
+                  "fb": "8 minutes is for 1 AU. Jupiter is about 5 times farther, so it takes about 5 times longer."
+                },
+                {
+                  "t": "No time at all",
+                  "ok": false,
+                  "fb": "Light is fast but not instant. It needs about 8 minutes for every AU."
+                },
+                {
+                  "t": "About 5 hours",
+                  "ok": false,
+                  "fb": "Check the units: 5.2 × 8 minutes ≈ 42 minutes, not hours."
+                }
+              ],
+              "items": [],
+              "fields": {
+                "Controls": "Planet: Earth (1 AU) / Mars (1.5 AU) / Jupiter (5.2 AU). Moving the control animates the light pulse with a minutes readout: 8.3 / 12.5 / 43 minutes.",
+                "Required change": "select Jupiter.",
+                "On success": "Measured: about 43 minutes at 5.2 AU. Each AU adds about 8 minutes."
+              }
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "Astronomers find a new icy object orbiting the Sun far beyond Neptune. Is it part of the solar system?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "Yes: everything that orbits the Sun belongs",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "No: only the eight planets count",
+                  "ok": false,
+                  "fb": "The solar system also includes moons, dwarf planets, asteroids and comets."
+                },
+                {
+                  "t": "No: it is too far from the Sun",
+                  "ok": false,
+                  "fb": "Distance doesn't matter. Anything held in orbit by the Sun belongs."
+                },
+                {
+                  "t": "Only if it is bigger than Earth",
+                  "ok": false,
+                  "fb": "Size doesn't decide it. Tiny comets are members too."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l1-a",
+          "q": "Why does the Sun look so much bigger and brighter than the stars at night?",
+          "teaches": [
+            2
+          ],
+          "teachesText": "slide 2",
+          "a": "It is a star that is far closer to us",
+          "w": [
+            "It is a different kind of object from stars",
+            "It is the largest star in the galaxy",
+            "It reflects light from all the planets"
+          ],
+          "fb": {
+            "It is a different kind of object from stars": "The Sun is a star, the same kind of object as the stars you see at night.",
+            "It is the largest star in the galaxy": "Many stars are much bigger. The Sun looks big because it is close.",
+            "It reflects light from all the planets": "The Sun makes its own light. Planets reflect the Sun's light."
+          },
+          "ex": "The Sun is an ordinary star. Every other star is so far away that it looks like a point."
+        },
+        {
+          "id": "x-o1l1-b",
+          "q": "Mars averages about 1.5 AU from the Sun. About how far is that in kilometers?",
+          "teaches": [
+            5
+          ],
+          "teachesText": "slide 5",
+          "a": "About 225 million km",
+          "w": [
+            "About 1.5 million km",
+            "About 150 million km",
+            "About 1.5 light-years"
+          ],
+          "fb": {
+            "About 1.5 million km": "1 AU is about 150 million km, so 1.5 AU is 1.5 × 150 million.",
+            "About 150 million km": "That's 1 AU. Mars is 1.5 AU, so multiply by 1.5.",
+            "About 1.5 light-years": "AU and light-years are different units. Mars is only light-minutes away."
+          },
+          "ex": "1.5 × 150 million km ≈ 225 million km."
+        },
+        {
+          "id": "x-o1l1-c",
+          "q": "You see a bright flash on the Sun right now. When did it really happen?",
+          "teaches": [
+            6
+          ],
+          "teachesText": "slide 6",
+          "a": "About 8 minutes ago",
+          "w": [
+            "At this exact moment",
+            "About 8 hours ago",
+            "About 8 days ago"
+          ],
+          "fb": {
+            "At this exact moment": "Light needs time to cross 150 million km, about 8 minutes.",
+            "About 8 hours ago": "Light is much faster than that. It needs about 8 minutes.",
+            "About 8 days ago": "That would make light far too slow. It takes about 8 minutes."
+          },
+          "ex": "Sunlight takes about 8 minutes to reach Earth, so we always see the Sun as it was 8 minutes earlier."
+        }
+      ],
+      "limits": [
+        "distances are averages, because orbits aren't perfect circles. The drawings are not to scale. The real Sun is far bigger, and the planets are far more spread out."
+      ],
+      "testout": {
+        "A": [
+          "1-0",
+          "1-15",
+          "1-28"
+        ],
+        "B": [
+          "1-30",
+          "1-31"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Science, Sun facts",
+          "u": "https://science.nasa.gov/sun/facts/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "IAU Resolution B2 (2012), astronomical unit = 149,597,870,700 m",
+          "u": "https://www.iau.org/static/resolutions/IAU2012_English.pdf",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Solar System overview",
+          "u": "https://science.nasa.gov/solar-system/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "o1-rocky",
+      "o": 1,
+      "n": 2,
+      "title": "The Rocky Planets",
+      "qs": [
+        "1-1",
+        "1-4",
+        "1-5",
+        "1-24",
+        "1-26",
+        "1-35",
+        "1-36"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": "sally-ride",
+      "terms": [
+        "Planet order",
+        "Terrestrial planets",
+        "Mercury",
+        "Mercury's atmosphere",
+        "Venus",
+        "Mars",
+        "Olympus Mons"
+      ],
+      "objective": "Today's goal: name the planets in order, describe the four rocky planets, and explain why Venus is hotter than Mercury.",
+      "refresher": "An atmosphere is the layer of gas around a planet. A thick atmosphere can trap heat.",
+      "teaches": {
+        "1-36": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-24": {
+          "slides": [
+            3
+          ],
+          "text": "3"
+        },
+        "1-1": {
+          "slides": [
+            4
+          ],
+          "text": "4"
+        },
+        "1-35": {
+          "slides": [
+            4
+          ],
+          "text": "4"
+        },
+        "1-5": {
+          "slides": [
+            5
+          ],
+          "text": "5"
+        },
+        "1-4": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        },
+        "1-26": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: name the planets in order, describe the four rocky planets, and explain why Venus is hotter than Mercury.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "system",
+          "cap": "In order from the Sun, the planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth is third. A memory trick: My Very Educated Mother Just Served Us Nachos.",
+          "base": true,
+          "corrected": "Part 4"
+        },
+        {
+          "n": 3,
+          "scene": "planet",
+          "cap": "The first four planets are the terrestrial planets. They're made of rock and metal, with solid surfaces you could stand on.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "planet",
+          "cap": "Mercury is the closest planet to the Sun and the smallest. It has almost no atmosphere to hold in heat, so its days are scorching and its nights are freezing.",
+          "base": true
+        },
+        {
+          "n": 5,
+          "scene": "planet",
+          "cap": "Venus is second from the Sun, but it's the hottest planet, even hotter than Mercury! Its thick carbon dioxide air traps heat like a heavy blanket. That's called a runaway greenhouse effect.",
+          "base": true
+        },
+        {
+          "n": 6,
+          "scene": "planet",
+          "cap": "Mars is the Red Planet. Rusty iron in its dust gives it that color. Mars also has Olympus Mons, the tallest volcano known in the solar system, about two and a half times as tall as Mount Everest.",
+          "base": true
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: the temperatures are typical values, and real ones vary by place and time. The planet drawings are not to scale.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-rocky",
+          "title": "Quick lab",
+          "scene": "planet",
+          "note": null,
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "predict",
+              "kind": "predict",
+              "steps": null,
+              "prompt": "Mercury is closest to the Sun. Which planet do you predict has the hottest surface?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "Venus, whose thick air traps heat",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Mercury, because it is closest",
+                  "ok": false,
+                  "fb": "Mercury has almost no air, so its heat escapes into space at night."
+                },
+                {
+                  "t": "Mars, because it looks red",
+                  "ok": false,
+                  "fb": "Mars is red because of rusty dust, not heat. It is cold."
+                },
+                {
+                  "t": "Earth, because it has oceans",
+                  "ok": false,
+                  "fb": "Oceans don't make a planet the hottest. Earth is far cooler than Venus."
+                }
+              ],
+              "items": [],
+              "fields": {
+                "On success": "Right. Venus's surface is about 465 °C day and night, hotter than Mercury's daytime 430 °C."
+              }
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "A newly found rocky planet orbits close to its star and has very thick carbon dioxide air. What would you predict about its surface?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "Very hot, because thick CO₂ air traps heat",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Freezing, because carbon dioxide is cold",
+                  "ok": false,
+                  "fb": "Thick carbon dioxide traps heat, as on Venus. It doesn't cool a planet."
+                },
+                {
+                  "t": "Just like Earth's surface",
+                  "ok": false,
+                  "fb": "Earth's air is mostly nitrogen and oxygen, with little carbon dioxide."
+                },
+                {
+                  "t": "No solid surface at all",
+                  "ok": false,
+                  "fb": "It's made of rock and metal, not mostly gas like the giant planets. The thick carbon dioxide is the clue: it traps heat."
+                }
+              ],
+              "items": [],
+              "fields": {},
+              "edited": "13.4 H"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l2-a",
+          "q": "Which planet's day side reaches about 430 °C while its night side drops to about −180 °C?",
+          "teaches": [
+            4
+          ],
+          "teachesText": "slide 4",
+          "a": "Mercury",
+          "w": [
+            "Venus",
+            "Mars",
+            "Earth"
+          ],
+          "fb": {
+            "Venus": "Venus's thick air keeps it hot day and night, about 465 °C everywhere.",
+            "Mars": "Mars is cold. Its days rarely get much above 20 °C.",
+            "Earth": "Earth's air and oceans keep day and night temperatures fairly close."
+          },
+          "ex": "With almost no atmosphere to hold heat, Mercury swings between scorching days and freezing nights."
+        },
+        {
+          "id": "x-o1l2-b",
+          "q": "What do Mercury, Venus, Earth and Mars have in common?",
+          "teaches": [
+            3
+          ],
+          "teachesText": "slide 3",
+          "a": "Solid, rocky surfaces",
+          "w": [
+            "Bright ring systems",
+            "Mostly hydrogen and helium",
+            "No atmosphere at all"
+          ],
+          "fb": {
+            "Bright ring systems": "Rings belong to the four giant planets, not the rocky ones.",
+            "Mostly hydrogen and helium": "That describes the gas giants Jupiter and Saturn.",
+            "No atmosphere at all": "Venus, Earth and Mars all have atmospheres. Only Mercury has almost none."
+          },
+          "ex": "They are the terrestrial planets: made of rock and metal, with surfaces you could stand on."
+        },
+        {
+          "id": "x-o1l2-c",
+          "q": "Why does Mars look red?",
+          "teaches": [
+            6
+          ],
+          "teachesText": "slide 6",
+          "a": "Rusty iron in its dust",
+          "w": [
+            "It is extremely hot",
+            "Its oceans are red",
+            "It reflects only red sunlight"
+          ],
+          "fb": {
+            "It is extremely hot": "Mars is cold. Its color comes from dust, not heat.",
+            "Its oceans are red": "Mars has no oceans today.",
+            "It reflects only red sunlight": "Its dust reflects mostly reddish light because of iron oxide, the same stuff as rust."
+          },
+          "ex": "Iron oxide, or rust, in Martian dust and rocks gives Mars its red color."
+        }
+      ],
+      "limits": [
+        "the temperatures are typical values, and real ones vary by place and time. The planet drawings are not to scale.",
+        "Rocky planets are made of rock and metal. A very hot one could even have a molten surface."
+      ],
+      "testout": {
+        "A": [
+          "1-1",
+          "1-4",
+          "1-5",
+          "1-24"
+        ],
+        "B": [
+          "1-26",
+          "1-35",
+          "1-36"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Science, Mercury",
+          "u": "https://science.nasa.gov/mercury/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Venus",
+          "u": "https://science.nasa.gov/venus/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Mars",
+          "u": "https://science.nasa.gov/mars/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "o1-giants",
+      "o": 1,
+      "n": 3,
+      "title": "The Giant Planets",
+      "qs": [
+        "1-2",
+        "1-3",
+        "1-21",
+        "1-22",
+        "1-23",
+        "1-25"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": "herrington",
+      "terms": [
+        "Jupiter",
+        "Great Red Spot",
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Ice giant"
+      ],
+      "objective": "Today's goal: describe the four giant planets and tell gas giants from ice giants.",
+      "refresher": "The four outer planets are much larger than the four inner, rocky ones.",
+      "teaches": {
+        "1-2": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-25": {
+          "slides": [
+            3
+          ],
+          "text": "3"
+        },
+        "1-3": {
+          "slides": [
+            4
+          ],
+          "text": "4"
+        },
+        "1-21": {
+          "slides": [
+            5
+          ],
+          "text": "5"
+        },
+        "1-22": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        },
+        "1-23": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: describe the four giant planets and tell gas giants from ice giants.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "compare",
+          "cap": "Jupiter is the largest planet. More than 1,300 Earths could fit inside it. It's a gas giant, made mostly of hydrogen and helium, with no solid surface to land on.",
+          "base": true
+        },
+        {
+          "n": 3,
+          "scene": "planet",
+          "cap": "See that reddish swirl? That's the Great Red Spot, a giant storm bigger than Earth. Astronomers have watched it rage for more than 150 years.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "planet",
+          "cap": "Saturn is famous for its huge, bright rings. They're made of countless pieces of ice and rock, from tiny grains to chunks as big as houses.",
+          "base": true
+        },
+        {
+          "n": 5,
+          "scene": "planet",
+          "cap": "Uranus spins tipped over on its side, probably because something huge crashed into it long ago. Each pole gets about 42 years of sunlight, then 42 years of darkness.",
+          "base": true
+        },
+        {
+          "n": 6,
+          "scene": "planet",
+          "cap": "Neptune is the farthest planet from the Sun. Uranus and Neptune are called ice giants because they contain lots of water, ammonia and methane. Methane helps make them look blue.",
+          "base": true
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: storms and rings change over time. The sizes shown are approximate, and the drawings are not to scale.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-giants",
+          "title": "Quick lab",
+          "scene": "planet",
+          "note": null,
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "predict",
+              "kind": "predict",
+              "steps": null,
+              "prompt": "Uranus is tilted about 98° and takes about 84 years to orbit the Sun. Predict what each pole experiences.",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "About 42 years of sun, then 42 years of dark",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Day and night every 24 hours, like Earth",
+                  "ok": false,
+                  "fb": "Uranus is tipped over, so each pole faces the Sun for half of its long orbit."
+                },
+                {
+                  "t": "Constant sunlight forever",
+                  "ok": false,
+                  "fb": "Each pole turns away from the Sun for half the orbit."
+                },
+                {
+                  "t": "No change at all during the orbit",
+                  "ok": false,
+                  "fb": "The huge tilt makes some of the most extreme seasons in the solar system."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "A newly found giant planet is made mostly of hydrogen and helium, with no solid surface. Which planets is it most like?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "The gas giants, Jupiter and Saturn",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "The ice giants, Uranus and Neptune",
+                  "ok": false,
+                  "fb": "Ice giants hold much more water, ammonia and methane."
+                },
+                {
+                  "t": "The rocky planets, like Earth",
+                  "ok": false,
+                  "fb": "Rocky planets have solid surfaces."
+                },
+                {
+                  "t": "The dwarf planets, like Pluto",
+                  "ok": false,
+                  "fb": "Dwarf planets are small, icy and rocky, not giant balls of gas."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l3-a",
+          "q": "Why are Uranus and Neptune called ice giants?",
+          "teaches": [
+            6
+          ],
+          "teachesText": "slide 6",
+          "a": "They hold lots of water, ammonia and methane",
+          "w": [
+            "They are covered by a frozen ice shell",
+            "They are the smallest planets",
+            "They are made mostly of hydrogen"
+          ],
+          "fb": {
+            "They are covered by a frozen ice shell": "\"Ice\" here means materials like water and ammonia, mostly deep inside, not a frozen crust.",
+            "They are the smallest planets": "They are giants, about four times Earth's width.",
+            "They are made mostly of hydrogen": "That describes the gas giants. Ice giants have much more water, ammonia and methane."
+          },
+          "ex": "Astronomers call water, ammonia and methane \"ices\". Uranus and Neptune contain lots of them."
+        },
+        {
+          "id": "x-o1l3-b",
+          "q": "Which planets have rings?",
+          "teaches": [
+            4
+          ],
+          "teachesText": "slide 4",
+          "a": "All four giants; Saturn's are brightest",
+          "w": [
+            "Only Saturn has rings",
+            "Every planet in the solar system",
+            "Only Jupiter and Saturn"
+          ],
+          "fb": {
+            "Only Saturn has rings": "Jupiter, Uranus and Neptune have rings too. They are just much fainter.",
+            "Every planet in the solar system": "The rocky planets have no rings.",
+            "Only Jupiter and Saturn": "Uranus and Neptune have thin, dark rings as well."
+          },
+          "ex": "All four giant planets have rings. Saturn's are by far the biggest and brightest."
+        },
+        {
+          "id": "x-o1l3-c",
+          "q": "What is Jupiter's Great Red Spot?",
+          "teaches": [
+            3
+          ],
+          "teachesText": "slide 3",
+          "a": "A storm larger than Earth",
+          "w": [
+            "A giant volcano on its surface",
+            "A crater left by a comet",
+            "A red moon passing in front"
+          ],
+          "fb": {
+            "A giant volcano on its surface": "Jupiter has no solid surface for volcanoes. The spot is a storm.",
+            "A crater left by a comet": "It is a swirling storm, watched for more than 150 years.",
+            "A red moon passing in front": "It is part of Jupiter's own clouds, not a moon."
+          },
+          "ex": "The Great Red Spot is a giant storm that has raged for well over a century."
+        }
+      ],
+      "limits": [
+        "storms and rings change over time. The sizes shown are approximate, and the drawings are not to scale."
+      ],
+      "testout": {
+        "A": [
+          "1-2",
+          "1-3",
+          "1-21"
+        ],
+        "B": [
+          "1-22",
+          "1-23",
+          "1-25"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Science, Jupiter",
+          "u": "https://science.nasa.gov/jupiter/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Saturn",
+          "u": "https://science.nasa.gov/saturn/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Uranus",
+          "u": "https://science.nasa.gov/uranus/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Neptune",
+          "u": "https://science.nasa.gov/neptune/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "o1-gravity",
+      "o": 1,
+      "n": 4,
+      "title": "Gravity and Orbits",
+      "qs": [
+        "1-6",
+        "1-7",
+        "1-29",
+        "1-33"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": "katherine-johnson",
+      "terms": [
+        "Gravity",
+        "Orbit",
+        "Satellite",
+        "Lunar gravity"
+      ],
+      "objective": "Today's goal: explain how gravity and forward motion make an orbit, and compare gravity on Earth and the Moon.",
+      "refresher": "Mass is the amount of matter in something. A pull is a force that draws things together.",
+      "teaches": {
+        "1-7": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-6": {
+          "slides": [
+            3,
+            4
+          ],
+          "text": "3–4"
+        },
+        "1-29": {
+          "slides": [
+            5
+          ],
+          "text": "5"
+        },
+        "1-33": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: explain how gravity and forward motion make an orbit, and compare gravity on Earth and the Moon.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "orbit",
+          "cap": "Gravity is a pull between anything that has mass. The Sun's gravity pulls on every planet, and that pull keeps them orbiting instead of flying off into space.",
+          "base": true
+        },
+        {
+          "n": 3,
+          "scene": "orbit",
+          "cap": "An orbit is the curved path one object follows around another. The planet is always moving forward, while gravity keeps bending its path toward the Sun. Forward motion plus a steady pull makes a loop.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "orbit",
+          "cap": "Try it! Slide the planet farther from the Sun. Farther planets feel weaker gravity, so they move more slowly and take much longer to go around once.",
+          "base": true
+        },
+        {
+          "n": 5,
+          "scene": "orbit",
+          "cap": "Anything that orbits another object is a satellite. The Moon is Earth's natural satellite. The space station and GPS satellites are human-made satellites.",
+          "base": true
+        },
+        {
+          "n": 6,
+          "scene": "bars",
+          "cap": "How strong gravity feels depends on where you are. The Moon has much less mass than Earth, so its surface gravity is only about one-sixth as strong. Jumping up at the same speed, you would rise about six times higher there, if you weren't wearing a heavy spacesuit.",
+          "base": true,
+          "corrected": "Part 4",
+          "edited": "13.4 H"
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: the orbit drawing uses circles and is not to scale. The Moon's gravity value is an average at its surface.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-gravity",
+          "title": "Quick lab",
+          "scene": "orbit",
+          "note": "uses the existing distance slider `r` from slide 4",
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "predict",
+              "kind": "predict",
+              "steps": null,
+              "prompt": "Before you move the slider: if a planet moves farther from the Sun, will its year get longer or shorter?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "Longer: it is slower on a bigger path",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Shorter: the trip is easier far away",
+                  "ok": false,
+                  "fb": "Far away, gravity is weaker, so the planet moves more slowly, and its path is longer too."
+                },
+                {
+                  "t": "The same length as before",
+                  "ok": false,
+                  "fb": "Both the speed and the path length change, so the year changes."
+                },
+                {
+                  "t": "It flies off into space",
+                  "ok": false,
+                  "fb": "It stays in orbit, just with a longer year."
+                }
+              ],
+              "items": [],
+              "fields": {
+                "Required change": "move the planet to the outer half of the slider.",
+                "On success": "Measured: the farther planet moves more slowly around a bigger loop, so its year is much longer."
+              }
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "A spacecraft is orbiting the Moon. Is it a satellite?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "Yes: anything that orbits another object is",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "No: only TV machines are satellites",
+                  "ok": false,
+                  "fb": "Satellites include any orbiting object, natural or human-made."
+                },
+                {
+                  "t": "No: satellites must orbit Earth",
+                  "ok": false,
+                  "fb": "A satellite can orbit any object: Earth, the Moon, a planet or a star."
+                },
+                {
+                  "t": "Only if it is a natural moon",
+                  "ok": false,
+                  "fb": "Human-made objects in orbit are satellites too."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l4-a",
+          "q": "If the Sun's gravity suddenly vanished, what would Earth do?",
+          "teaches": [
+            3
+          ],
+          "teachesText": "slide 3",
+          "a": "Fly off in a straight line",
+          "w": [
+            "Fall straight into the Sun",
+            "Stop moving where it is",
+            "Keep orbiting just as before"
+          ],
+          "fb": {
+            "Fall straight into the Sun": "With no pull, nothing would draw Earth inward.",
+            "Stop moving where it is": "Earth would keep its speed. Only its curved path would end.",
+            "Keep orbiting just as before": "Gravity bends the path. Without it, there's no orbit."
+          },
+          "ex": "An orbit is forward motion plus a steady pull. Remove the pull, and Earth would move straight ahead."
+        },
+        {
+          "id": "x-o1l4-b",
+          "q": "Why can astronauts on the Moon bound so high with each step?",
+          "teaches": [
+            6
+          ],
+          "teachesText": "slide 6",
+          "a": "The Moon's gravity is about 1/6 of Earth's",
+          "w": [
+            "The Moon has no gravity at all",
+            "Their spacesuits push them upward",
+            "The Moon spins very fast"
+          ],
+          "fb": {
+            "The Moon has no gravity at all": "The Moon has gravity. It holds astronauts on its surface, just more weakly.",
+            "Their spacesuits push them upward": "The suits are heavy. The weak gravity is what lets them bound.",
+            "The Moon spins very fast": "The Moon spins slowly, once a month. Its low mass gives weak gravity."
+          },
+          "ex": "The Moon has much less mass than Earth, so its surface gravity is only about one-sixth as strong."
+        },
+        {
+          "id": "x-o1l4-c",
+          "q": "Which of these is a natural satellite of Earth?",
+          "teaches": [
+            5
+          ],
+          "teachesText": "slide 5",
+          "a": "The Moon",
+          "w": [
+            "The International Space Station",
+            "A GPS navigation satellite",
+            "The Sun"
+          ],
+          "fb": {
+            "The International Space Station": "It orbits Earth, but it was built by people.",
+            "A GPS navigation satellite": "It is a satellite, but a human-made one.",
+            "The Sun": "The Sun doesn't orbit Earth. Earth orbits the Sun."
+          },
+          "ex": "A natural satellite is a natural object that orbits another. The Moon is Earth's.",
+          "edited": "13.4 H"
+        }
+      ],
+      "limits": [
+        "the orbit drawing uses circles and is not to scale. The Moon's gravity value is an average at its surface."
+      ],
+      "testout": {
+        "A": [
+          "1-6",
+          "1-7"
+        ],
+        "B": [
+          "1-29",
+          "1-33"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Space Place, What Is Gravity?",
+          "u": "https://spaceplace.nasa.gov/what-is-gravity/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA, Moon Fact Sheet (surface gravity 1.62 m/s²)",
+          "u": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+          "tag": "S",
+          "tagNote": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "o1-spin",
+      "o": 1,
+      "n": 5,
+      "title": "Days, Years and Seasons",
+      "qs": [
+        "1-8",
+        "1-9",
+        "1-10"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": "mae-jemison",
+      "terms": [
+        "Rotation",
+        "Year",
+        "Axial tilt"
+      ],
+      "objective": "Today's goal: explain what causes day and night, what a year is, and why we have seasons.",
+      "refresher": "An axis is an imaginary line that something spins around.",
+      "teaches": {
+        "1-9": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-8": {
+          "slides": [
+            3
+          ],
+          "text": "3"
+        },
+        "1-10": {
+          "slides": [
+            4,
+            5,
+            6
+          ],
+          "text": "4–6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: explain what causes day and night, what a year is, and why we have seasons.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "spin",
+          "cap": "Earth spins on its axis, an imaginary line through the North and South Poles. An average solar day, from noon to noon, takes 24 hours. Measured against the stars, one spin takes 23 hours 56 minutes. The side facing the Sun has day, and the side facing away has night.",
+          "base": true,
+          "corrected": "Part 4",
+          "edited": "13.4 H"
+        },
+        {
+          "n": 3,
+          "scene": "orbit",
+          "cap": "While it spins, Earth also travels around the Sun. One trip around takes about 365 days. That's a year.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "seasons",
+          "cap": "Earth's axis is tilted about 23 and a half degrees, and it always leans the same direction in space. That tilt, not our distance from the Sun, is the main cause of Earth's seasons.",
+          "base": true,
+          "edited": "13.4 H"
+        },
+        {
+          "n": 5,
+          "scene": "seasons",
+          "cap": "Try it! When your half of Earth leans toward the Sun, sunlight hits more directly and days are longer, so it's summer. Leaning away brings winter. Slide the tilt to zero, and the seasons almost disappear.",
+          "base": true,
+          "edited": "13.4 H"
+        },
+        {
+          "n": 6,
+          "scene": "title",
+          "cap": "Here's the twist: Earth is actually closest to the Sun in early January, during winter in the north. That proves distance isn't what makes the seasons.",
+          "base": true
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: the drawings exaggerate sizes and are not to scale. Day length and the strength of the seasons also depend on how far north or south you live.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-spin",
+          "title": "Quick lab",
+          "scene": "seasons",
+          "note": "uses the existing tilt slider",
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "predict",
+              "kind": "predict",
+              "steps": null,
+              "prompt": "Before you move the slider: Earth's orbit is nearly circular. What happens to the seasons if Earth's tilt is zero?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "The seasons almost disappear",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "The seasons get stronger",
+                  "ok": false,
+                  "fb": "Seasons come from the tilt. With no tilt, sunlight hits each place about the same way all year."
+                },
+                {
+                  "t": "Nothing changes at all",
+                  "ok": false,
+                  "fb": "The tilt is the main cause of Earth's seasons, so removing it almost removes them."
+                },
+                {
+                  "t": "Every place has night all year",
+                  "ok": false,
+                  "fb": "Earth still spins, so every place still has day and night."
+                }
+              ],
+              "items": [],
+              "fields": {
+                "Required change": "set the tilt to 0°.",
+                "On success": "Measured: at 0° tilt, the sunlight on each place barely changes during the year. The seasons almost vanish."
+              },
+              "edited": "13.4 H"
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "It is summer in Australia. What season is it in Canada?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "Winter, because the north leans away",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Summer, because Earth is closest to the Sun",
+                  "ok": false,
+                  "fb": "Distance isn't the cause. The two halves of Earth lean opposite ways."
+                },
+                {
+                  "t": "Summer too, since seasons are worldwide",
+                  "ok": false,
+                  "fb": "Opposite hemispheres have opposite seasons."
+                },
+                {
+                  "t": "Spring, because Canada is farther north",
+                  "ok": false,
+                  "fb": "When one hemisphere has summer, the other has winter."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l5-a",
+          "q": "Earth is closest to the Sun in early January. What does this show about seasons?",
+          "teaches": [
+            6
+          ],
+          "teachesText": "slide 6",
+          "a": "Distance doesn't cause them",
+          "w": [
+            "January is summer everywhere",
+            "The seasons are caused by distance",
+            "Earth has no seasons at all"
+          ],
+          "fb": {
+            "January is summer everywhere": "It is winter in the north in January.",
+            "The seasons are caused by distance": "If distance caused them, the north would have summer in January, but it has winter.",
+            "Earth has no seasons at all": "Earth clearly has seasons, caused by its tilt."
+          },
+          "ex": "The north has winter when Earth is closest to the Sun, so distance can't be what makes the seasons."
+        },
+        {
+          "id": "x-o1l5-b",
+          "q": "What causes day and night?",
+          "teaches": [
+            2
+          ],
+          "teachesText": "slide 2",
+          "a": "Earth spinning on its axis",
+          "w": [
+            "Earth orbiting the Sun",
+            "The Moon blocking the Sun",
+            "The Sun switching off each night"
+          ],
+          "fb": {
+            "Earth orbiting the Sun": "One orbit takes a year. Day and night come from the daily spin.",
+            "The Moon blocking the Sun": "That's a solar eclipse, which is rare and brief.",
+            "The Sun switching off each night": "The Sun shines all the time. Your side of Earth turns away from it."
+          },
+          "ex": "Earth spins about once a day, carrying you into sunlight and then into darkness."
+        },
+        {
+          "id": "x-o1l5-c",
+          "q": "A planet on a nearly circular orbit, like Earth's, has no axis tilt at all. What are its seasons like?",
+          "teaches": [
+            5
+          ],
+          "teachesText": "slide 5",
+          "a": "It has almost no seasons",
+          "w": [
+            "Very strong seasons",
+            "A new season every day",
+            "Winter all year everywhere"
+          ],
+          "fb": {
+            "Very strong seasons": "Strong seasons come from a big tilt, not zero tilt.",
+            "A new season every day": "Seasons follow the orbit, not the daily spin.",
+            "Winter all year everywhere": "Without tilt, each place gets about the same sunlight all year. That isn't winter everywhere."
+          },
+          "ex": "On a nearly circular orbit, tilt is what makes seasons. With no tilt, sunlight stays nearly the same all year.",
+          "edited": "13.4 H"
+        }
+      ],
+      "limits": [
+        "the drawings exaggerate sizes and are not to scale. Day length and the strength of the seasons also depend on how far north or south you live.",
+        "Earth's orbit is nearly circular. A planet on a very stretched orbit could have seasons from its changing distance, even with no tilt."
+      ],
+      "testout": {
+        "A": [
+          "1-8",
+          "1-9"
+        ],
+        "B": [
+          "1-10"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Space Place, What Causes the Seasons?",
+          "u": "https://spaceplace.nasa.gov/seasons/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA, Earth Fact Sheet (obliquity about 23.44°; sidereal rotation about 23.93 h)",
+          "u": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+          "tag": "K",
+          "tagNote": null,
+          "note": "Claude Chat opened this page on 2026-10-20 only for the radius values; the obliquity and rotation values weren't re-checked"
+        }
+      ]
+    },
+    {
+      "id": "o1-moon",
+      "o": 1,
+      "n": 6,
+      "title": "The Moon and Eclipses",
+      "qs": [
+        "1-11",
+        "1-12",
+        "1-13",
+        "1-14",
+        "1-34"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": "banneker",
+      "terms": [
+        "Moon",
+        "Giant-impact hypothesis",
+        "Moon phases",
+        "Solar eclipse",
+        "Lunar eclipse"
+      ],
+      "objective": "Today's goal: explain how the Moon probably formed, why its phases change, and how solar and lunar eclipses differ.",
+      "refresher": "A shadow forms where an object blocks light.",
+      "teaches": {
+        "1-11": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-34": {
+          "slides": [
+            3
+          ],
+          "text": "3"
+        },
+        "1-12": {
+          "slides": [
+            4
+          ],
+          "text": "4"
+        },
+        "1-13": {
+          "slides": [
+            5
+          ],
+          "text": "5"
+        },
+        "1-14": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: explain how the Moon probably formed, why its phases change, and how solar and lunar eclipses differ.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "orbit",
+          "cap": "A moon is a natural object that orbits a planet. Earth has one Moon, and it takes about a month to go around us.",
+          "base": true
+        },
+        {
+          "n": 3,
+          "scene": "impact",
+          "cap": "Where did the Moon come from? The leading idea is the giant-impact hypothesis. Long ago, a Mars-sized object smashed into the young Earth, and the debris came together to form the Moon.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "phases",
+          "cap": "The Moon doesn't make its own light. Outside a lunar eclipse, about half the Moon is sunlit. As it orbits, we see different amounts of that sunlit half. Those are the phases, from new moon to full moon and back again.",
+          "base": true,
+          "edited": "13.4 H"
+        },
+        {
+          "n": 5,
+          "scene": "eclipse",
+          "cap": "In a solar eclipse, the Moon passes between Earth and the Sun and blocks the Sun's light. Its shadow falls on a small part of Earth.",
+          "base": true
+        },
+        {
+          "n": 6,
+          "scene": "eclipse",
+          "cap": "In a lunar eclipse, Earth sits between the Sun and the Moon, and Earth's shadow falls on the Moon. The Moon often turns a coppery red, because a little sunlight bends through Earth's air and still reaches it.",
+          "base": true
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: the drawings are not to scale, since the real Moon is about 30 Earth-widths away. The giant-impact idea is the leading hypothesis and is still being tested.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-moon",
+          "title": "Quick lab",
+          "scene": "phases",
+          "note": null,
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "predict",
+              "kind": "predict",
+              "steps": null,
+              "prompt": "Move the Moon toward the Sun's direction, as seen from Earth. Which phase do you predict we see?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "New moon: its lit side faces away",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Full moon",
+                  "ok": false,
+                  "fb": "At full moon, the Moon is on the far side of Earth from the Sun."
+                },
+                {
+                  "t": "Half moon",
+                  "ok": false,
+                  "fb": "Half moon happens a quarter of the way around."
+                },
+                {
+                  "t": "A solar eclipse every month",
+                  "ok": false,
+                  "fb": "The Moon's orbit is tilted, so it usually passes just above or below the Sun."
+                }
+              ],
+              "items": [],
+              "fields": {
+                "Controls": "Moon position: toward the Sun's direction / quarter / opposite the Sun.",
+                "Required change": "\"toward the Sun's direction\".",
+                "On success": "Measured: the sunlit half faces away from us. That's a new moon."
+              },
+              "edited": "13.4 H"
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "During a full moon, the Moon slowly turns coppery red. What is happening?",
+              "scene": null,
+              "choices": [
+                {
+                  "t": "A lunar eclipse",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "A solar eclipse",
+                  "ok": false,
+                  "fb": "In a solar eclipse, the Moon blocks the Sun. Here Earth's shadow is on the Moon."
+                },
+                {
+                  "t": "A new moon",
+                  "ok": false,
+                  "fb": "A new moon is dark and near the Sun, not full and red."
+                },
+                {
+                  "t": "The Moon is heating up",
+                  "ok": false,
+                  "fb": "The red comes from sunlight bent through Earth's air, not heat."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l6-a",
+          "q": "Why don't we get an eclipse every month?",
+          "teaches": [
+            5,
+            6
+          ],
+          "teachesText": "slides 5–6",
+          "a": "The Moon's tilted orbit usually misses",
+          "w": [
+            "The Moon stops orbiting some months",
+            "Eclipses happen only in winter",
+            "The Sun is too small to block"
+          ],
+          "fb": {
+            "The Moon stops orbiting some months": "The Moon orbits Earth every month without stopping.",
+            "Eclipses happen only in winter": "Eclipses can happen in any season.",
+            "The Sun is too small to block": "In an eclipse, the Moon blocks the Sun, not the other way around."
+          },
+          "ex": "The Moon's orbit is tilted a little. Most months it passes just above or below the Sun–Earth line."
+        },
+        {
+          "id": "x-o1l6-b",
+          "q": "Outside a lunar eclipse, about half the Moon is sunlit. Why do we see phases?",
+          "teaches": [
+            4
+          ],
+          "teachesText": "slide 4",
+          "a": "We see different amounts of its lit half",
+          "w": [
+            "Earth's shadow covers part of it",
+            "Clouds on the Moon hide part of it",
+            "The Moon shrinks and grows"
+          ],
+          "fb": {
+            "Earth's shadow covers part of it": "Earth's shadow touches the Moon only during a lunar eclipse.",
+            "Clouds on the Moon hide part of it": "The Moon has no clouds.",
+            "The Moon shrinks and grows": "The Moon stays the same size. Only our view of its lit half changes."
+          },
+          "ex": "As the Moon orbits, we see more or less of its sunlit half.",
+          "edited": "13.4 H"
+        },
+        {
+          "id": "x-o1l6-c",
+          "q": "What is the leading explanation for how the Moon formed?",
+          "teaches": [
+            3
+          ],
+          "teachesText": "slide 3",
+          "a": "Debris from a giant impact on Earth",
+          "w": [
+            "It was captured from the asteroid belt",
+            "It broke off from the Sun",
+            "It formed from a frozen comet"
+          ],
+          "fb": {
+            "It was captured from the asteroid belt": "That idea doesn't fit the Moon's makeup, which is similar to Earth's outer layers.",
+            "It broke off from the Sun": "The Moon's rocks are nothing like the Sun's gas.",
+            "It formed from a frozen comet": "The Moon is rocky, not icy like a comet."
+          },
+          "ex": "A Mars-sized body probably hit the young Earth, and the debris came together as the Moon."
+        }
+      ],
+      "limits": [
+        "the drawings are not to scale, since the real Moon is about 30 Earth-widths away. The giant-impact idea is the leading hypothesis and is still being tested."
+      ],
+      "testout": {
+        "A": [
+          "1-11",
+          "1-12",
+          "1-13"
+        ],
+        "B": [
+          "1-14",
+          "1-34"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Science, Moon formation",
+          "u": "https://science.nasa.gov/moon/formation/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Eclipses",
+          "u": "https://science.nasa.gov/eclipses/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA, Moon Fact Sheet",
+          "u": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+          "tag": "S",
+          "tagNote": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "id": "o1-small",
+      "o": 1,
+      "n": 7,
+      "title": "Small Worlds",
+      "qs": [
+        "1-16",
+        "1-17",
+        "1-18",
+        "1-19",
+        "1-20",
+        "1-27",
+        "1-32"
+      ],
+      "source": "baseline v6.2 + Part 4",
+      "lum": null,
+      "terms": [
+        "Asteroid belt",
+        "Ceres",
+        "Dwarf planet",
+        "Kuiper Belt",
+        "Comet",
+        "Meteor",
+        "Meteorite"
+      ],
+      "objective": "Today's goal: tell asteroids, dwarf planets, Kuiper Belt objects, comets, meteors and meteorites apart.",
+      "refresher": "An orbit is the path one object follows around another.",
+      "teaches": {
+        "1-17": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-32": {
+          "slides": [
+            2
+          ],
+          "text": "2"
+        },
+        "1-16": {
+          "slides": [
+            3
+          ],
+          "text": "3"
+        },
+        "1-27": {
+          "slides": [
+            4
+          ],
+          "text": "4"
+        },
+        "1-18": {
+          "slides": [
+            5
+          ],
+          "text": "5"
+        },
+        "1-20": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        },
+        "1-19": {
+          "slides": [
+            6
+          ],
+          "text": "6"
+        }
+      },
+      "slides": [
+        {
+          "n": 1,
+          "scene": "title",
+          "cap": "Today's goal: tell asteroids, dwarf planets, Kuiper Belt objects, comets, meteors and meteorites apart.",
+          "add": "Part 4.0 objective slide"
+        },
+        {
+          "n": 2,
+          "scene": "system",
+          "cap": "Between Mars and Jupiter lies the main asteroid belt, with millions of rocky chunks orbiting the Sun. The biggest object in it is Ceres.",
+          "base": true
+        },
+        {
+          "n": 3,
+          "scene": "compare",
+          "cap": "Ceres and Pluto are dwarf planets. They orbit the Sun and they're round, but they haven't cleared other objects out of their paths. That's why Pluto was reclassified as a dwarf planet in 2006.",
+          "base": true
+        },
+        {
+          "n": 4,
+          "scene": "system",
+          "cap": "Past Neptune is the Kuiper Belt, a huge zone of icy objects. Pluto lives there, along with many other icy little worlds.",
+          "base": true
+        },
+        {
+          "n": 5,
+          "scene": "comet",
+          "cap": "Comets are like dirty snowballs, made of ice, dust and rock. When one gets near the Sun, its ice turns to gas and forms glowing tails that generally point away from the Sun: a straighter gas tail and often a curved dust tail.",
+          "base": true,
+          "edited": "13.4 H"
+        },
+        {
+          "n": 6,
+          "scene": "meteor",
+          "cap": "A shooting star isn't a star at all. It's a meteor: the streak of light from a space rock rushing into our air so fast that it heats up and glows. Out in space, that rock is called a meteoroid. If a piece survives and lands on the ground, it's called a meteorite.",
+          "base": true,
+          "corrected": "Part 4",
+          "edited": "13.4 H"
+        },
+        {
+          "n": 7,
+          "scene": "lab",
+          "cap": "Quick lab. Make a prediction first, then try a new situation.",
+          "add": "Part 4.0 quick lab slide"
+        },
+        {
+          "n": 8,
+          "scene": "title",
+          "cap": "Assumptions and limits: the belts are drawn crowded so you can see them, but real asteroids are very far apart. Object counts are estimates that keep changing.",
+          "add": "Part 4.0 limits slide"
+        }
+      ],
+      "labs": [
+        {
+          "id": "q-1-small",
+          "title": "Quick lab",
+          "scene": null,
+          "note": null,
+          "tasks": [
+            {
+              "tag": "Guided practice",
+              "kindRaw": "sort",
+              "kind": "sort",
+              "steps": null,
+              "prompt": "Sort each description: meteoroid, meteor or meteorite.",
+              "scene": "meteor",
+              "choices": [],
+              "items": [
+                {
+                  "t": "A small rock drifting through space",
+                  "to": "meteoroid"
+                },
+                {
+                  "t": "A streak of light high in the night sky",
+                  "to": "meteor"
+                },
+                {
+                  "t": "A stone that fell from space, found on the ground",
+                  "to": "meteorite"
+                }
+              ],
+              "fields": {
+                "Wrong-placement feedback": {
+                  "text": "",
+                  "sub": [
+                    {
+                      "key": "meteoroid misplaced",
+                      "text": "In space, before it hits the air, it's a meteoroid."
+                    },
+                    {
+                      "key": "meteor misplaced",
+                      "text": "The glowing streak in the air is the meteor."
+                    },
+                    {
+                      "key": "meteorite misplaced",
+                      "text": "What survives and lands is a meteorite."
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "tag": "New situation",
+              "kindRaw": "choose",
+              "kind": "choose",
+              "steps": null,
+              "prompt": "A comet swings close to the Sun. Which way will its tails point?",
+              "scene": "comet",
+              "choices": [
+                {
+                  "t": "Away from the Sun",
+                  "ok": true,
+                  "fb": null
+                },
+                {
+                  "t": "Always behind its path",
+                  "ok": false,
+                  "fb": "Tails point away from the Sun, not simply behind the comet's motion."
+                },
+                {
+                  "t": "Straight toward the Sun",
+                  "ok": false,
+                  "fb": "Sunlight and the solar wind push the tails away from the Sun."
+                },
+                {
+                  "t": "Comets never have tails",
+                  "ok": false,
+                  "fb": "Comets grow tails as their ice turns to gas near the Sun."
+                }
+              ],
+              "items": [],
+              "fields": {}
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "id": "x-o1l7-a",
+          "q": "Why is Pluto called a dwarf planet?",
+          "teaches": [
+            3
+          ],
+          "teachesText": "slide 3",
+          "a": "It hasn't cleared its orbit's neighborhood",
+          "w": [
+            "It is a moon of Neptune",
+            "It is not round",
+            "It doesn't orbit the Sun like the planets do"
+          ],
+          "fb": {
+            "It is a moon of Neptune": "Pluto orbits the Sun, not Neptune.",
+            "It is not round": "Pluto is round. That's one reason it is a dwarf planet, not an asteroid.",
+            "It doesn't orbit the Sun like the planets do": "Pluto orbits the Sun, out in the Kuiper Belt."
+          },
+          "ex": "Pluto is round and orbits the Sun, but it shares its region with many other objects, so it is a dwarf planet."
+        },
+        {
+          "id": "x-o1l7-b",
+          "q": "A space rock survives its fall and lands in a field. What is it called?",
+          "teaches": [
+            6
+          ],
+          "teachesText": "slide 6",
+          "a": "A meteorite",
+          "w": [
+            "A meteor",
+            "A meteoroid",
+            "A comet"
+          ],
+          "fb": {
+            "A meteor": "The meteor is the streak of light. What lands is a meteorite.",
+            "A meteoroid": "It is a meteoroid while it's still out in space.",
+            "A comet": "A comet is an icy body orbiting the Sun, not a rock on the ground."
+          },
+          "ex": "Meteoroid in space, meteor in the air, meteorite on the ground."
+        },
+        {
+          "id": "x-o1l7-c",
+          "q": "Where are most icy worlds like Pluto found?",
+          "teaches": [
+            4
+          ],
+          "teachesText": "slide 4",
+          "a": "In the Kuiper Belt, beyond Neptune",
+          "w": [
+            "In the main asteroid belt",
+            "Inside Saturn's rings, among the ice chunks",
+            "In orbit around the Moon"
+          ],
+          "fb": {
+            "In the main asteroid belt": "That belt, between Mars and Jupiter, is mostly rocky.",
+            "Inside Saturn's rings, among the ice chunks": "Saturn's rings are made of small ice and rock pieces, not icy worlds like Pluto.",
+            "In orbit around the Moon": "Pluto-like worlds orbit the Sun far beyond Neptune."
+          },
+          "ex": "The Kuiper Belt, beyond Neptune, is home to Pluto and many other icy bodies."
+        }
+      ],
+      "limits": [
+        "the belts are drawn crowded so you can see them, but real asteroids are very far apart. Object counts are estimates that keep changing."
+      ],
+      "testout": {
+        "A": [
+          "1-16",
+          "1-17",
+          "1-18",
+          "1-19"
+        ],
+        "B": [
+          "1-20",
+          "1-27",
+          "1-32"
+        ]
+      },
+      "sources": [
+        {
+          "t": "NASA Science, Asteroids",
+          "u": "https://science.nasa.gov/solar-system/asteroids/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Comets",
+          "u": "https://science.nasa.gov/solar-system/comets/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "NASA Science, Meteors and Meteorites",
+          "u": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        },
+        {
+          "t": "IAU 2006 Resolution B5 (planet definition)",
+          "u": null,
+          "tag": "K",
+          "tagNote": null,
+          "note": null
+        }
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "id": "1-0",
+      "t": "The Sun",
+      "q": "What is the Sun?",
+      "a": "A star",
+      "w": [
+        "A planet",
+        "A giant moon",
+        "A comet"
+      ],
+      "ex": "The Sun is a star: a huge ball of hot gas, mostly hydrogen and helium. It's the closest star to Earth."
+    },
+    {
+      "id": "1-1",
+      "t": "Mercury",
+      "q": "Which planet is closest to the Sun?",
+      "a": "Mercury",
+      "w": [
+        "Venus",
+        "Jupiter",
+        "Earth"
+      ],
+      "ex": "Mercury is the closest planet to the Sun and the smallest planet in the solar system."
+    },
+    {
+      "id": "1-2",
+      "t": "Jupiter",
+      "q": "What is the largest planet in our solar system?",
+      "a": "Jupiter",
+      "w": [
+        "Saturn",
+        "Neptune",
+        "Earth"
+      ],
+      "ex": "Jupiter is so big that more than 1,000 Earths could fit inside it."
+    },
+    {
+      "id": "1-3",
+      "t": "Saturn",
+      "q": "Which planet is famous for its huge, bright rings?",
+      "a": "Saturn",
+      "w": [
+        "Mars",
+        "Mercury",
+        "Venus"
+      ],
+      "ex": "All four giant planets have rings, but Saturn's are the biggest and brightest. They're made of billions of chunks of ice and rock."
+    },
+    {
+      "id": "1-4",
+      "t": "Mars",
+      "q": "Which planet is called the Red Planet?",
+      "a": "Mars",
+      "w": [
+        "Jupiter",
+        "Venus",
+        "Mercury"
+      ],
+      "ex": "Mars looks red because its dust is full of iron oxide, the same stuff as rust."
+    },
+    {
+      "id": "1-5",
+      "t": "Venus",
+      "q": "Which planet is the hottest?",
+      "a": "Venus",
+      "w": [
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "ex": "Venus is hotter than Mercury even though it's farther from the Sun. Its thick carbon dioxide air traps heat (a runaway greenhouse effect), about 465 °C at the surface."
+    },
+    {
+      "id": "1-6",
+      "t": "Orbit",
+      "q": "What is an orbit?",
+      "a": "The curved path one object follows around another because of gravity",
+      "w": [
+        "The spinning of a planet on its own axis, which gives us day and night",
+        "A ring of dust and ice that circles around a planet's middle",
+        "The force that pushes objects away from a fast-spinning planet"
+      ],
+      "ex": "Earth orbits the Sun, and the Moon orbits Earth. Gravity keeps pulling them into a curved path."
+    },
+    {
+      "id": "1-7",
+      "t": "Gravity",
+      "q": "What force keeps the planets orbiting the Sun?",
+      "a": "Gravity",
+      "w": [
+        "Magnetism",
+        "Wind",
+        "Friction"
+      ],
+      "ex": "Gravity is the pull between objects that have mass. The Sun's huge mass keeps every planet in orbit."
+    },
+    {
+      "id": "1-8",
+      "t": "Year",
+      "q": "About how long does Earth take to go around the Sun once?",
+      "a": "About 365 days",
+      "w": [
+        "24 hours",
+        "30 days",
+        "About 1,000 days"
+      ],
+      "ex": "One trip around the Sun is one year: about 365.25 days. The extra quarter day is why we have leap years."
+    },
+    {
+      "id": "1-9",
+      "t": "Rotation",
+      "q": "What causes day and night on Earth?",
+      "a": "Earth spinning on its axis",
+      "w": [
+        "Earth moving around the Sun",
+        "The Moon blocking the Sun",
+        "The Sun switching off at night"
+      ],
+      "ex": "Earth rotates once about every 24 hours. The side facing the Sun has day, and the side facing away has night."
+    },
+    {
+      "id": "1-10",
+      "t": "Axial tilt",
+      "q": "What causes Earth's seasons?",
+      "a": "The tilt of Earth's axis",
+      "w": [
+        "Earth getting closer to and farther from the Sun",
+        "The Moon's phases",
+        "Clouds blocking sunlight"
+      ],
+      "ex": "Earth is tilted about 23.5°. When your half of Earth leans toward the Sun, you get summer. Earth is actually closest to the Sun in early January!"
+    },
+    {
+      "id": "1-11",
+      "t": "Moon",
+      "q": "What is a moon?",
+      "a": "A natural object orbiting a planet or other world",
+      "w": [
+        "A small star that shines with its own light at night",
+        "A small planet that orbits the Sun with no air",
+        "A broken-off piece of the Sun that cooled down"
+      ],
+      "ex": "A moon is a natural satellite. Planets, dwarf planets and even some asteroids have moons. Earth has one; Saturn has more than 280 known moons (count as of 2026, and still growing)."
+    },
+    {
+      "id": "1-12",
+      "t": "Moon phases",
+      "q": "Why does the Moon seem to change shape during the month?",
+      "a": "We see different amounts of its sunlit side as it orbits Earth",
+      "w": [
+        "Earth's shadow covers a different part of it each night",
+        "Clouds drifting across the Moon's surface hide part of it",
+        "The Moon actually shrinks and grows over the month"
+      ],
+      "ex": "Normally about half of the Moon is lit by the Sun. As the Moon orbits Earth, we see more or less of that lit half. Earth's shadow only covers the Moon during a lunar eclipse."
+    },
+    {
+      "id": "1-13",
+      "t": "Solar eclipse",
+      "q": "What happens during a solar eclipse?",
+      "a": "The Moon passes between Earth and the Sun",
+      "w": [
+        "Earth passes between the Sun and the Moon",
+        "The Sun goes behind Jupiter",
+        "The Moon hides behind Earth"
+      ],
+      "ex": "In a solar eclipse, the Moon blocks the Sun's light for part of Earth. Only look at the Sun through approved solar viewers. Telescopes, binoculars and cameras need their own solar filters on the front, even if you wear eclipse glasses."
+    },
+    {
+      "id": "1-14",
+      "t": "Lunar eclipse",
+      "q": "What happens during a lunar eclipse?",
+      "a": "Earth's shadow falls on the Moon",
+      "w": [
+        "The Moon blocks the Sun from view",
+        "The Moon moves behind the Sun",
+        "The Sun's light switches off briefly"
+      ],
+      "ex": "Earth passes between the Sun and the Moon. The Moon often turns a coppery red, called a Blood Moon."
+    },
+    {
+      "id": "1-15",
+      "t": "Astronomical unit (AU)",
+      "q": "What is an astronomical unit (AU)?",
+      "a": "The average distance from Earth to the Sun",
+      "w": [
+        "The distance light travels in one year",
+        "The average distance from Earth to the Moon",
+        "The width of the whole solar system"
+      ],
+      "ex": "1 AU is about 150 million km (officially, exactly 149,597,870,700 meters). Earth's real distance from the Sun changes a little during the year. Astronomers use AU to measure distances inside the solar system."
+    },
+    {
+      "id": "1-16",
+      "t": "Dwarf planet",
+      "q": "What is Pluto called today?",
+      "a": "A dwarf planet",
+      "w": [
+        "The ninth planet",
+        "A moon of Neptune",
+        "A comet"
+      ],
+      "ex": "In 2006, astronomers created the dwarf planet category. Pluto is round and orbits the Sun, but it hasn't cleared its path of other objects."
+    },
+    {
+      "id": "1-17",
+      "t": "Asteroid belt",
+      "q": "Where is the main asteroid belt?",
+      "a": "Between Mars and Jupiter",
+      "w": [
+        "Between Earth and Mars",
+        "Out beyond Neptune's orbit",
+        "Between Venus and Earth"
+      ],
+      "ex": "Millions of rocky asteroids orbit the Sun between Mars and Jupiter."
+    },
+    {
+      "id": "1-18",
+      "t": "Comet",
+      "q": "What is a comet mostly made of?",
+      "a": "Ice, dust and rock",
+      "w": [
+        "Fire",
+        "Pure metal",
+        "Hot gas, like a star"
+      ],
+      "ex": "Comets are \"dirty snowballs.\" Near the Sun, their ice turns to gas and they grow tails that point away from the Sun: a straight gas tail and often a curved dust tail."
+    },
+    {
+      "id": "1-19",
+      "t": "Meteorite",
+      "q": "A space rock that survives the trip and lands on the ground is a...",
+      "a": "Meteorite",
+      "w": [
+        "Meteor",
+        "Meteoroid",
+        "Comet"
+      ],
+      "ex": "Meteoroid: the rock in space. Meteor: the streak of light as it heats up and glows in the air. Meteorite: what lands on the ground."
+    },
+    {
+      "id": "1-20",
+      "t": "Meteor",
+      "q": "What is a \"shooting star\" really?",
+      "a": "A space rock heating up and glowing in Earth's air",
+      "w": [
+        "A star falling out of the sky toward Earth",
+        "An old satellite exploding in space",
+        "Lightning flashing high above the clouds"
+      ],
+      "ex": "That streak of light is called a meteor. Most are smaller than a pebble. They glow because they hit the air at tens of kilometers per second."
+    },
+    {
+      "id": "1-21",
+      "t": "Uranus",
+      "q": "Which planet spins tipped over on its side?",
+      "a": "Uranus",
+      "w": [
+        "Neptune",
+        "Mars",
+        "Saturn"
+      ],
+      "ex": "Uranus is tilted about 98°, so it spins almost on its side as it orbits the Sun. Scientists think a giant collision long ago knocked it over."
+    },
+    {
+      "id": "1-22",
+      "t": "Neptune",
+      "q": "Which planet is farthest from the Sun?",
+      "a": "Neptune",
+      "w": [
+        "Pluto",
+        "Uranus",
+        "Jupiter"
+      ],
+      "ex": "Neptune is the eighth and farthest planet. Pluto is farther from the Sun on average, but it's a dwarf planet, and its stretched orbit sometimes brings it closer than Neptune."
+    },
+    {
+      "id": "1-23",
+      "t": "Ice giant",
+      "q": "Which planet is an \"ice giant\"?",
+      "a": "Neptune",
+      "w": [
+        "Jupiter",
+        "Saturn",
+        "Mercury"
+      ],
+      "ex": "Uranus and Neptune are ice giants. They hold lots of water, ammonia and methane. Jupiter and Saturn are gas giants."
+    },
+    {
+      "id": "1-24",
+      "t": "Terrestrial planets",
+      "q": "Which planets are the rocky (terrestrial) planets?",
+      "a": "Mercury, Venus, Earth and Mars",
+      "w": [
+        "Jupiter, Saturn, Uranus and Neptune",
+        "Earth, Jupiter, Saturn and Pluto",
+        "Only Earth and Mars"
+      ],
+      "ex": "The four inner planets have solid, rocky surfaces you could stand on."
+    },
+    {
+      "id": "1-25",
+      "t": "Great Red Spot",
+      "q": "What is Jupiter's Great Red Spot?",
+      "a": "A giant storm bigger than Earth",
+      "w": [
+        "A volcano taller than Mount Everest",
+        "An ocean of glowing red lava",
+        "A huge crater from an asteroid hit"
+      ],
+      "ex": "The Great Red Spot is a storm that has been swirling for at least 150 years."
+    },
+    {
+      "id": "1-26",
+      "t": "Olympus Mons",
+      "q": "Where is Olympus Mons, the tallest volcano known in the solar system?",
+      "a": "Mars",
+      "w": [
+        "Earth",
+        "Venus",
+        "The Moon"
+      ],
+      "ex": "Olympus Mons is about 22 km tall, around 2.5 times the height of Mount Everest."
+    },
+    {
+      "id": "1-27",
+      "t": "Kuiper Belt",
+      "q": "What is the Kuiper Belt?",
+      "a": "A zone of icy objects beyond Neptune",
+      "w": [
+        "A ring of dust and rock around Jupiter",
+        "Another name for the main asteroid belt",
+        "A belt of clouds around Earth's equator"
+      ],
+      "ex": "Pluto lives in the Kuiper Belt, along with thousands of other icy worlds."
+    },
+    {
+      "id": "1-28",
+      "t": "Sunlight travel time",
+      "q": "About how long does sunlight take to reach Earth?",
+      "a": "About 8 minutes",
+      "w": [
+        "Instantly",
+        "About 8 seconds",
+        "About 8 days"
+      ],
+      "ex": "Light is fast, but the Sun is 150 million km away. The sunlight you see left the Sun about 8 minutes ago."
+    },
+    {
+      "id": "1-29",
+      "t": "Satellite",
+      "q": "What is a satellite?",
+      "a": "Any object that orbits another object",
+      "w": [
+        "Only a machine that sends TV signals",
+        "A type of star",
+        "A telescope on a mountain"
+      ],
+      "ex": "The Moon is a natural satellite. The International Space Station is an artificial one."
+    },
+    {
+      "id": "1-30",
+      "t": "Hydrogen",
+      "q": "Which gas makes up most of the Sun?",
+      "a": "Hydrogen",
+      "w": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "ex": "The Sun is about 73% hydrogen and 25% helium by mass."
+    },
+    {
+      "id": "1-31",
+      "t": "Solar system",
+      "q": "What is the solar system?",
+      "a": "The Sun and everything that orbits it",
+      "w": [
+        "All the stars you can see in the night sky",
+        "Just the eight planets and nothing else",
+        "Another name for the Milky Way galaxy"
+      ],
+      "ex": "The solar system includes the Sun, planets, moons, dwarf planets, asteroids and comets."
+    },
+    {
+      "id": "1-32",
+      "t": "Ceres",
+      "q": "Which of these is NOT a planet?",
+      "a": "Ceres",
+      "w": [
+        "Mars",
+        "Neptune",
+        "Venus"
+      ],
+      "ex": "Ceres is a dwarf planet in the asteroid belt. It's the largest object there."
+    },
+    {
+      "id": "1-33",
+      "t": "Lunar gravity",
+      "q": "How strong is gravity on the Moon compared with Earth?",
+      "a": "About one-sixth as strong",
+      "w": [
+        "Twice as strong",
+        "Exactly the same",
+        "There is no gravity on the Moon"
+      ],
+      "ex": "On the Moon you'd weigh about 1/6 of your Earth weight. That's why astronauts could bounce around."
+    },
+    {
+      "id": "1-34",
+      "t": "Giant-impact hypothesis",
+      "q": "What is the leading explanation for how our Moon formed?",
+      "a": "A Mars-sized object crashed into the young Earth",
+      "w": [
+        "The Moon was a comet that got stuck in orbit",
+        "The Moon formed at the same time as the Sun",
+        "Earth's gravity captured a passing wandering planet"
+      ],
+      "ex": "Debris from that giant collision came together to form the Moon about 4.5 billion years ago."
+    },
+    {
+      "id": "1-35",
+      "t": "Mercury's atmosphere",
+      "q": "Which planet has almost no atmosphere, with blazing days and freezing nights?",
+      "a": "Mercury",
+      "w": [
+        "Venus",
+        "Earth",
+        "Neptune"
+      ],
+      "ex": "With no thick air to hold heat, Mercury goes from about 430 °C in the day to −180 °C at night."
+    },
+    {
+      "id": "1-36",
+      "t": "Planet order",
+      "q": "Which planet is third from the Sun?",
+      "a": "Earth",
+      "w": [
+        "Mars",
+        "Venus",
+        "Jupiter"
+      ],
+      "ex": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Memory trick: My Very Educated Mother Just Served Us Nachos."
+    }
+  ]
+}
